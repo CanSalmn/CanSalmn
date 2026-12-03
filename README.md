@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:3178C6&height=160&section=header" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:512BD4,100:3178C6&height=160&section=header" alt="header" />
 </p>
 
 <h1 align="center">Hi, I'm Mikail Can Salman 👋</h1>
@@ -59,5 +59,5 @@ public class Developer
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3178C6,100:512BD4&height=120&section=footer" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:3178C6,100:512BD4&height=120&section=footer" alt="footer" />
 </p>
