@@ -1,7 +1,10 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:3178C6&height=200&section=header&text=Mikail%20Can%20Salman&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Backend%20Developer%20%E2%80%A2%20.NET%20%26%20React&descAlignY=58&descSize=18&animation=fadeIn" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:3178C6&height=160&section=header" alt="header" />
 </p>
+
+<h1 align="center">Hi, I'm Mikail Can Salman 👋</h1>
+<h3 align="center">Backend Developer · .NET & React</h3>
 
 <p align="center">
   <a href="https://github.com/CanSalmn">
@@ -48,19 +51,10 @@ public class Developer
   <img src="https://img.shields.io/badge/IIS-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white" />
 </p>
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=CanSalmn&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CanSalmn&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+### 🔥 GitHub Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=CanSalmn&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=CanSalmn&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
 </p>
 
 <!-- Footer -->
